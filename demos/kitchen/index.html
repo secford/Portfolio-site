@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Демонстрационный сайт студии кухонь на заказ с интерактивным расчётом.">
+    <title>Тихая форма — кухни на заказ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="estimate.js" defer></script>
+</head>
+<body>
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="header shell">
+        <a class="brand" href="#" aria-label="Тихая форма, главная">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span>ТИХАЯ<br>ФОРМА</span>
+        </a>
+        <nav class="nav" aria-label="Разделы сайта">
+            <a href="#collections">Варианты кухонь</a>
+            <a href="#process">Как работаем</a>
+            <a href="#faq">Вопросы</a>
+        </nav>
+        <a class="button button-outline" href="#estimate">Рассчитать кухню <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+        <section class="hero shell" aria-labelledby="hero-title">
+            <img class="hero-image" src="assets/kitchen-hero.webp" alt="Кухня с фасадами из тёмного ореха и светлым каменным островом" fetchpriority="high">
+            <div class="hero-content">
+                <h1 id="hero-title">Кухни на заказ <em>под ваш дом</em></h1>
+                <p>Спроектируем кухню под размеры помещения, вашу технику и привычки.</p>
+                <a class="button button-light" href="#estimate">Узнать стоимость <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+
+        <section class="section shell" id="collections" aria-labelledby="collections-title">
+            <div class="section-heading">
+                <h2 id="collections-title">Три подхода<br>к одной кухне</h2>
+                <p>Сравните материалы и выберите вариант, с которого хотите начать расчёт.</p>
+            </div>
+            <div class="projects">
+                <article class="project">
+                    <a href="#estimate" class="project-image light-oak" data-finish="laminate" aria-label="Рассчитать кухню со светлым дубом"></a>
+                    <div class="project-caption">
+                        <div>
+                            <h3>Светлый дуб</h3>
+                            <p>Тёплое дерево и светлые фасады</p>
+                        </div>
+                        <a class="icon-link" href="#estimate" data-finish="laminate" aria-label="Рассчитать кухню со светлым дубом">↗</a>
+                    </div>
+                </article>
+                <article class="project">
+                    <a href="#estimate" class="project-image graphite" data-finish="enamel" aria-label="Рассчитать графитовую кухню"></a>
+                    <div class="project-caption">
+                        <div>
+                            <h3>Матовый графит</h3>
+                            <p>Тёмная эмаль и скрытые ручки</p>
+                        </div>
+                        <a class="icon-link" href="#estimate" data-finish="enamel" aria-label="Рассчитать графитовую кухню">↗</a>
+                    </div>
+                </article>
+                <article class="project">
+                    <a href="#estimate" class="project-image olive" data-finish="veneer" aria-label="Рассчитать оливковую кухню со шпоном"></a>
+                    <div class="project-caption">
+                        <div>
+                            <h3>Олива и дуб</h3>
+                            <p>Окрашенные фасады и натуральный шпон</p>
+                        </div>
+                        <a class="icon-link" href="#estimate" data-finish="veneer" aria-label="Рассчитать оливковую кухню со шпоном">↗</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section process" id="process" aria-labelledby="process-title">
+            <div class="shell">
+                <div class="section-heading">
+                    <h2 id="process-title">От плана<br>до установки</h2>
+                    <p>Заранее определяем, где будут розетки, техника и места хранения.</p>
+                </div>
+                <ol class="steps">
+                    <li><span>01</span><h3>Замер</h3><p>Фиксируем размеры, коммуникации и список техники.</p></li>
+                    <li><span>02</span><h3>Проект и смета</h3><p>Подбираем фасады и фурнитуру, согласуем раскладку и комплектацию.</p></li>
+                    <li><span>03</span><h3>Изготовление и монтаж</h3><p>Собираем мебель, устанавливаем её и проверяем подгонку фасадов.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section shell calculator" id="estimate" aria-labelledby="estimate-title">
+            <div>
+                <h2 id="estimate-title">Из чего складывается стоимость</h2>
+                <p>Укажите планировку, длину и материал фасадов. Итог зависит от размеров, угловых секций и комплектации.</p>
+                <p class="fine-print">Калькулятор демонстрационный. Суммы рассчитаны по условным тарифам без техники и монтажа.</p>
+            </div>
+            <form class="estimate-form" id="estimate-form">
+                <fieldset>
+                    <legend>Планировка</legend>
+                    <div class="choices">
+                        <label><input type="radio" name="layout" value="straight" checked><span>Прямая</span></label>
+                        <label><input type="radio" name="layout" value="corner"><span>Угловая</span></label>
+                        <label><input type="radio" name="layout" value="island"><span>С островом</span></label>
+                    </div>
+                </fieldset>
+                <label class="length" for="length">Длина вдоль стен <output id="length-value" for="length">3,0 м</output></label>
+                <input type="range" id="length" name="length" min="2" max="8" step="0.5" value="3">
+                <div class="range-scale" aria-hidden="true"><span>2 м</span><span>8 м</span></div>
+                <label class="material-label" for="finish">Материал фасадов</label>
+                <select id="finish" name="finish">
+                    <option value="laminate">Ламинат под светлый дуб</option>
+                    <option value="enamel">Матовая эмаль</option>
+                    <option value="veneer">Натуральный шпон</option>
+                </select>
+                <div class="estimate-result">
+                    <div>
+                        <p>Ориентировочная стоимость</p>
+                        <output id="price" aria-live="polite">168 000–202 000 ₽</output>
+                    </div>
+                    <button class="button button-dark" id="copy" type="button">Скопировать расчёт</button>
+                </div>
+                <p id="copy-status" class="copy-status" role="status"></p>
+                <textarea id="estimate-text" aria-label="Текст расчёта для копирования" hidden readonly></textarea>
+            </form>
+        </section>
+
+        <section class="section shell faq" id="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title">Частые вопросы</h2>
+            <div>
+                <details>
+                    <summary>Что нужно для первого расчёта?</summary>
+                    <p>Длина и высота стен, фото помещения и пример понравившейся кухни. Если уже выбрали технику, пригодятся размеры моделей.</p>
+                </details>
+                <details>
+                    <summary>Можно ли спроектировать кухню под мою технику?</summary>
+                    <p>Да. По размерам техники можно предусмотреть нишу, вентиляцию и доступ к розеткам до изготовления мебели.</p>
+                </details>
+                <details>
+                    <summary>Когда становится известна точная стоимость?</summary>
+                    <p>После замера, выбора материалов и согласования проекта. В смете отдельно указываются мебель, столешница, доставка и монтаж.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="shell">
+            <a class="footer-name" href="#">Тихая форма</a>
+            <p>Демонстрационный сайт. Интерьеры сгенерированы для портфолио.</p>
+            <a href="#main">Наверх ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

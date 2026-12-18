@@ -1,44 +1,170 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of websites and applications">
-  <title>Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ee">
+  <meta name="description" content="Secford — дизайн, разработка и редизайн сайтов для бизнеса. Посмотрите интерактивные демо и обсудите свой проект в Telegram.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Secford — дизайн и разработка сайтов для бизнеса">
+  <meta property="og:description" content="Лендинги, сайты услуг и редизайн. Примеры работ и прямой контакт в Telegram.">
+  <meta property="og:url" content="https://secford.github.io/Portfolio-site/">
+  <meta property="og:image" content="https://secford.github.io/Portfolio-site/assets/preview.jpg">
+  <title>Secford — сайты для бизнеса</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-  <div class="noise"></div>
-
-  <header>
-    <div class="container">
-      <div class="header-content">
-        <span class="badge">Portfolio</span>
-        <h1>Projects</h1>
-        <p class="subtitle">Collection of websites and applications, gathered in one place</p>
-      </div>
-    </div>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="#top" aria-label="Secford, в начало"><span class="brand-mark" aria-hidden="true"></span>secford</a>
+    <nav class="site-nav" aria-label="Разделы портфолио">
+      <a href="#work">Работы</a>
+      <a href="#services">Услуги</a>
+    </nav>
+    <a class="button button-outline header-contact" href="https://t.me/verssteck">Telegram <span aria-hidden="true">↗</span></a>
   </header>
 
-  <main class="container">
-    <div class="filter-bar">
-      <button class="filter-btn" data-filter="all">All</button>
+  <main id="main">
+    <div class="shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal" aria-hidden="true"></span>Веб-дизайн и разработка</p>
+          <h1 id="hero-title">Делаю сайты<br class="hero-break"> для бизнеса<span class="accent">.</span></h1>
+          <p class="hero-intro">Лендинги и сайты услуг, где клиент может понять предложение, посмотреть примеры и оставить заявку.</p>
+          <div class="hero-actions">
+            <a class="button button-accent" href="https://t.me/verssteck">Обсудить проект <span aria-hidden="true">↗</span></a>
+            <a class="button button-text" href="#work">Смотреть работы <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <a class="hero-project" href="demos/kitchen/" aria-label="Открыть демо-сайт «Тихая форма»">
+          <div class="project-window">
+            <div class="window-bar">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>Сайт мебельной студии</span>
+            </div>
+            <img src="assets/kitchen-hero.webp" alt="Главная страница сайта «Тихая форма» с фотографией кухни" width="1120" height="700" fetchpriority="high">
+          </div>
+          <div class="hero-project-caption">
+            <span>Тихая форма</span>
+            <span>Открыть демо <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <h2 id="work-title">Избранные работы</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <a class="work-picture" href="demos/kitchen/#estimate" aria-label="Попробовать калькулятор «Тихая форма»">
+              <img src="assets/kitchen-estimate.webp" alt="Калькулятор стоимости кухни с выбором планировки и материала" width="1120" height="700" loading="lazy" decoding="async">
+            </a>
+            <div class="work-caption">
+              <div>
+                <p class="project-type">Мебель · Демо</p>
+                <h3>Тихая форма</h3>
+                <p>Лендинг студии кухонь с примерами фасадов и интерактивным расчётом стоимости.</p>
+              </div>
+              <a class="round-link" href="demos/kitchen/" aria-label="Смотреть сайт «Тихая форма»"><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <a class="work-picture" href="https://secford.github.io/LandigSite/" aria-label="Открыть Ashwood Hideaway">
+              <img src="assets/ashwood.webp" alt="Главная страница Ashwood Hideaway с видом на бассейн у моря" width="1120" height="700" loading="lazy" decoding="async">
+            </a>
+            <div class="work-caption">
+              <div>
+                <p class="project-type">Отдых · Демо</p>
+                <h3 lang="en">Ashwood Hideaway</h3>
+                <p>Лендинг загородного комплекса с подборкой домиков, фотогалереей и разделом с контактами.</p>
+              </div>
+              <a class="round-link" href="https://secford.github.io/LandigSite/" aria-label="Смотреть Ashwood Hideaway"><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <a class="work-picture" href="https://secford.github.io/MoveCompany-Website/" aria-label="Открыть American Horizon">
+              <img src="assets/horizon.webp" alt="Главная страница American Horizon Moving &amp; Storage" width="1120" height="700" loading="lazy" decoding="async">
+            </a>
+            <div class="work-caption">
+              <div>
+                <p class="project-type">Услуги · Демо</p>
+                <h3 lang="en">American Horizon</h3>
+                <p>Многостраничный сайт компании по переездам с разделами услуг и формой запроса сметы.</p>
+              </div>
+              <a class="round-link" href="https://secford.github.io/MoveCompany-Website/" aria-label="Смотреть American Horizon"><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <details class="more-work">
+          <summary>Ещё четыре проекта</summary>
+          <div class="more-grid">
+            <a class="small-project" href="https://secford.github.io/DumplingKindom-website/">
+              <img src="assets/dumpling.webp" alt="" width="1120" height="700" loading="lazy" decoding="async">
+              <span class="small-project-name"><span lang="en">Kingdom of Dumpling</span><span class="project-type">Ресторан · Демо</span></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="small-project" href="https://secford.github.io/Golf-website/">
+              <img src="assets/golf.webp" alt="" width="1120" height="700" loading="lazy" decoding="async">
+              <span class="small-project-name"><span lang="en">Hunting Hawk</span><span class="project-type">Гольф-клуб · Демо</span></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="small-project" href="https://secford.github.io/EpesAi-site/">
+              <img src="assets/epes.webp" alt="" width="1120" height="700" loading="lazy" decoding="async">
+              <span class="small-project-name"><span lang="en">Epes</span><span class="project-type">Инструменты с ИИ · Демо</span></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="small-project" href="https://secford.github.io/Allianz-site/">
+              <img src="assets/allianz.webp" alt="" width="1120" height="700" loading="lazy" decoding="async">
+              <span class="small-project-name"><span lang="en">Allianz Technology</span><span class="project-type">Корпоративный сайт · Концепт</span></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </details>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <h2 id="services-title">Чем могу помочь</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service">
+            <h3>Лендинг</h3>
+            <p>Одна страница для услуги, продукта или рекламы. Соберу предложение, примеры работ и способ оставить заявку.</p>
+          </article>
+          <article class="service">
+            <h3>Сайт компании</h3>
+            <p>Отдельные страницы услуг, каталог или портфолио. Добавлю нужные формы, калькулятор или связь через мессенджер.</p>
+          </article>
+          <article class="service">
+            <h3>Редизайн</h3>
+            <p>Обновлю структуру и оформление действующего сайта. Проверю, как им пользоваться на телефоне.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-title">
+        <div>
+          <h2 id="contact-title">Обсудим ваш сайт?</h2>
+          <p>Расскажите о задаче или пришлите ссылку на текущий сайт. Предложу, с чего начать, и оценю объём работ.</p>
+        </div>
+        <a class="button button-accent" href="https://t.me/verssteck">Написать в Telegram <span aria-hidden="true">↗</span></a>
+      </section>
     </div>
-    <div class="projects-grid" id="projects"></div>
   </main>
 
-  <footer>
-    <div class="container">
-      <span class="footer-line"></span>
-      <p>&copy; <span id="year"></span> Portfolio</p>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="#top" aria-label="Secford, в начало"><span class="brand-mark" aria-hidden="true"></span>secford</a>
+    <div class="footer-links">
+      <a href="https://github.com/SecFord">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://t.me/verssteck">@verssteck <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
-
-  <script src="projects.js"></script>
-  <script src="script.js"></script>
 </body>
 </html>
